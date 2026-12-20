@@ -10,7 +10,7 @@ use Twig\TemplateWrapper;
 trait ResponseTrait
 {
     /**
-     * @param array<string, mixed>               $handleResponse
+     * @param array<mixed>|Response              $handleResponse      Oro's UpdateHandlerFacade::update() returns an untyped array
      * @param array<string, mixed>               $additionalParameter
      * @param array<string, string|list<string>> $headers
      */

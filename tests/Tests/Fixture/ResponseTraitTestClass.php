@@ -17,7 +17,7 @@ class ResponseTraitTestClass
     ) {}
 
     /**
-     * @param array<string, mixed>               $handleResponse
+     * @param array<mixed>|Response              $handleResponse      untyped like Oro's UpdateHandlerFacade::update()
      * @param array<string, mixed>               $additionalParameter
      * @param array<string, string|list<string>> $headers
      */
